@@ -28,3 +28,4 @@ overrides:
   undici: '>=8.12.3'
   minimatch: '>=11.0.7'
   glob: '>=14.0.2'
+  cross-spawn: '>=7.1.1'
