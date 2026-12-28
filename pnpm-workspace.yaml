@@ -8,7 +8,7 @@ overrides:
   '@modelcontextprotocol/sdk': '>=1.31.0'
   qs: '>=6.16.1'
   '@isaacs/brace-expansion': ^5.0.1
-  hono: '>=4.13.16'
+  hono: '>=4.13.26'
   ip-address: '>=10.7.4'
   tar: '>=8.0.0'
   '@hono/node-server': '>=2.1.6'
